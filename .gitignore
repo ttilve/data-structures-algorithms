@@ -1,0 +1,13 @@
+# Maven
+target/
+
+# Generated Lucene index
+data/lucene/index/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
